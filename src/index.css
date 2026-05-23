@@ -1,0 +1,136 @@
+/*
+HEX #5CD1FF RGB 92, 209, 255 HSL 197, 64%, 68% 
+
+HEX #00457C RGB 0, 69, 124 HSL 207, 100%, 24% 
+
+HEX #FFFFFF RGB 255, 255, 255 HSL 207, 0% 100% 
+*/
+
+@import './components/atoms/components-styles.css';
+
+body {
+  background-color: rgb(181, 249, 249);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.profile-button {
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 50% !important;
+  padding: 0 !important;
+  border: 2px solid rgba(25, 122, 135, 0.2) !important;
+  background-color: #f8f9fa !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+  transition: all 0.3s ease !important;
+  min-width: 44px !important;
+  flex-shrink: 0 !important;
+  cursor: pointer !important;
+  position: relative !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+}
+
+.profile-button:hover {
+  border-color: rgba(25, 122, 135, 0.4) !important;
+  background-color: rgba(25, 122, 135, 0.05) !important;
+  transform: scale(1.05) !important;
+  box-shadow: 0 4px 16px rgba(25, 122, 135, 0.2) !important;
+}
+
+.profile-button:focus {
+  outline: 2px solid rgba(25, 122, 135, 0.5) !important;
+  outline-offset: 2px !important;
+  border-color: rgba(25, 122, 135, 0.6) !important;
+}
+
+.profile-button:active {
+  transform: scale(0.95) !important;
+  box-shadow: 0 2px 8px rgba(25, 122, 135, 0.3) !important;
+}
+
+.profile-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.profile-button:hover .profile-image {
+  transform: scale(1.1);
+}
+
+.profile-icon {
+  color: rgba(25, 122, 135, 0.7) !important;
+  font-size: 20px !important;
+  transition: all 0.3s ease !important;
+}
+
+.profile-button:hover .profile-icon {
+  color: #00457C !important;
+  transform: scale(1.1) !important;
+}
+
+@media (max-width: 1199.98px) and (min-width: 768px) {
+  .profile-button {
+    width: 42px !important;
+    height: 42px !important;
+  }
+  
+  .profile-icon {
+    font-size: 18px !important;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .profile-button {
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+  }
+  
+  .profile-icon {
+    font-size: 16px !important;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .profile-button {
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 36px !important;
+  }
+  
+  .profile-icon {
+    font-size: 14px !important;
+  }
+}
+
+@media (min-width: 1200px) {
+  .profile-button {
+    width: 48px !important;
+    height: 48px !important;
+    min-width: 48px !important;
+  }
+  
+  .profile-icon {
+    font-size: 22px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-button {
+    width: 32px !important;
+    height: 32px !important;
+  }
+  
+  .profile-icon {
+    font-size: 14px !important;
+  }
+}
